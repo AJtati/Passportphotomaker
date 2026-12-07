@@ -46,3 +46,12 @@
 - Before any Firebase deploy, verify the active Firebase login with `npx firebase login:list`.
 - If the active deploy account is not `choosindichaalu@gmail.com`, switch explicitly before deploying.
 - Prefer `npx firebase deploy --only hosting --account choosindichaalu@gmail.com` for Hosting deploys in this repo.
+
+## Default style for messages to the user
+
+Use [ASD-STE100 Simplified Technical English](https://www.asd-ste100.org/) (Issue 9) by default for updates, questions, explanations, and final replies. Follow a different language or style when the user requests it for the task.
+
+- Put the result or main point first. Use short, direct sentences and the active voice. Aim for 20 words or fewer per procedural sentence and 25 words or fewer per descriptive sentence.
+- Use approved words in their approved meanings when you know them. Use one term for one meaning. Keep exact technical names and define unfamiliar terms or abbreviations on first use.
+- Use one action per step. Start each step with a direct verb. Number the steps when the order matters.
+- Apply this default to chat with the user. Follow the task's requirements for code, quoted text, and other deliverables.
